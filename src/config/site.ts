@@ -36,11 +36,11 @@ export const siteConfig = {
 
   /** Contact addresses. Use the same address for all of them if you only have one. */
   email: {
-    general: "hello@kasamava.com",
-    business: "hello@kasamava.com",
-    collaborators: "hello@kasamava.com",
-    partnerships: "hello@kasamava.com",
-    privacy: "hello@kasamava.com",
+    general: "phongcao@kasamava.com",
+    business: "phongcao@kasamava.com",
+    collaborators: "phongcao@kasamava.com",
+    partnerships: "phongcao@kasamava.com",
+    privacy: "phongcao@kasamava.com",
   },
 
   /** Book-a-meeting link (Calendly). */
@@ -63,7 +63,7 @@ export const siteConfig = {
    */
   phones: [
     { label: "US & Canada", number: "" as string },
-    { label: "Philippines", number: "+63 2 8856 4120" as string },
+    { label: "Philippines", number: "" as string },
   ],
 
   /** Where the business serves clients. */

@@ -40,7 +40,7 @@ All four forms (Services, For Businesses, Join, Contact) are defined in `src/lib
 
 Submissions go to `POST /api/inquiry` (`src/app/api/inquiry/route.ts`), which validates them again on the server and then:
 
-- **Email (primary):** if `SMTP_HOST`, `SMTP_USER` and `SMTP_PASS` are set, the submission is emailed to `FORMS_TO_EMAIL` (default `hello@kasamava.com`), with Reply-To set to the visitor's address.
+- **Email (primary):** if `SMTP_HOST`, `SMTP_USER` and `SMTP_PASS` are set, the submission is emailed to `FORMS_TO_EMAIL` (default `phongcao@kasamava.com`), with Reply-To set to the visitor's address.
 - **Webhook (optional):** if `FORMS_WEBHOOK_URL` is set, the submission is also posted as JSON.
 - **If nothing is configured:** responds `503 not_configured`. The visitor is told plainly that **nothing was sent** and gets a button that opens their email app with all their answers filled in.
 
