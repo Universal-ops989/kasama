@@ -2,6 +2,18 @@ import Image from "next/image";
 import { images } from "@/lib/images";
 import { ButtonLink, Container, Eyebrow } from "@/components/ui/primitives";
 import { Reveal } from "@/components/ui/Reveal";
+import { HeroSlideshow } from "./HeroSlideshow";
+
+/** Background slideshow, in order. Add, remove or reorder photos here (registry: src/lib/images.ts). */
+const backgroundSlides = [
+  images.bgHikersSummit,
+  images.bgOfficeLaugh,
+  images.bgOfficeBlazer,
+  images.bgHeadsetLaptop,
+  images.bgVideoMeeting,
+  images.bgHeadsetDesk,
+  images.bgDataReview,
+];
 
 const principles = [
   "Trust",
@@ -29,6 +41,8 @@ export function Hero() {
       <div aria-hidden className="absolute top-1/3 -left-40 -z-10 size-[30rem] rounded-full bg-midnight blur-3xl" />
       <div aria-hidden className="absolute -top-20 right-0 -z-10 size-[28rem] rounded-full bg-gold/10 blur-3xl" />
 
+      <div className="relative">
+      <HeroSlideshow slides={backgroundSlides} />
       <Container className="grid items-center gap-14 pt-32 pb-16 sm:pt-40 lg:min-h-[92vh] lg:grid-cols-12 lg:gap-10 lg:pt-36 lg:pb-24">
         <div className="lg:col-span-6">
           <Reveal>
@@ -103,6 +117,7 @@ export function Hero() {
           </div>
         </Reveal>
       </Container>
+      </div>
 
       {/* Principles ribbon */}
       <div className="border-t border-white/10">

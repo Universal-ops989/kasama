@@ -2,6 +2,13 @@ import type { StaticImageData } from "next/image";
 
 import heroCollaboration from "@/assets/images/hero-collaboration.jpg";
 import handsTogether from "@/assets/images/hands-together.jpg";
+import bgHikersSummit from "@/assets/images/bg-hikers-summit.jpg";
+import bgOfficeLaugh from "@/assets/images/bg-office-laugh.jpg";
+import bgOfficeBlazer from "@/assets/images/bg-office-blazer.jpg";
+import bgHeadsetLaptop from "@/assets/images/bg-headset-laptop.jpg";
+import bgVideoMeeting from "@/assets/images/bg-video-meeting.jpg";
+import bgHeadsetDesk from "@/assets/images/bg-headset-desk.jpg";
+import bgDataReview from "@/assets/images/bg-data-review.jpg";
 import foodSpices from "@/assets/images/food-spices.jpg";
 import foodBowl from "@/assets/images/food-bowl.jpg";
 import natureLandscape from "@/assets/images/nature-landscape.jpg";
@@ -38,6 +45,35 @@ export const images = {
   heroCollaboration: {
     src: heroCollaboration,
     alt: "Four colleagues gathered around a laptop, smiling as they work through a problem together",
+  },
+  /* Homepage hero background slideshow (Pexels License). */
+  bgHikersSummit: {
+    src: bgHikersSummit,
+    alt: "A team of hikers climbing a snowy mountain together under a clear blue sky",
+  },
+  bgOfficeLaugh: {
+    src: bgOfficeLaugh,
+    alt: "A smiling professional in a white blazer working on her laptop in a bright office",
+  },
+  bgOfficeBlazer: {
+    src: bgOfficeBlazer,
+    alt: "A professional in a cream suit working at a laptop in a minimal white office",
+  },
+  bgHeadsetLaptop: {
+    src: bgHeadsetLaptop,
+    alt: "A smiling assistant wearing headphones and glasses working on her laptop",
+  },
+  bgVideoMeeting: {
+    src: bgVideoMeeting,
+    alt: "A team in a meeting room talking with a remote colleague on a large video screen",
+  },
+  bgHeadsetDesk: {
+    src: bgHeadsetDesk,
+    alt: "A remote assistant wearing headphones working at a tidy home office desk",
+  },
+  bgDataReview: {
+    src: bgDataReview,
+    alt: "A team reviewing charts on a large screen during a meeting",
   },
   handsTogether: {
     src: handsTogether,
