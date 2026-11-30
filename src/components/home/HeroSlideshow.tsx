@@ -58,7 +58,9 @@ export function HeroSlideshow({ slides }: { slides: SiteImage[] }) {
   }, []);
 
   return (
-    <div className="absolute inset-0">
+    // pointer-events-none: this layer covers the whole hero, so it must let clicks
+    // through to the buttons and links on top; only the controls below take clicks.
+    <div className="pointer-events-none absolute inset-0">
       {/* Photo layer: behind everything else in the hero */}
       <div aria-hidden className="absolute inset-0 -z-20 overflow-hidden">
         {slides.map((slide, i) => {
@@ -101,7 +103,7 @@ export function HeroSlideshow({ slides }: { slides: SiteImage[] }) {
         <div
           role="group"
           aria-label="Background photo slideshow"
-          className="absolute right-4 bottom-4 z-20 flex items-center gap-1 rounded-full bg-navy/60 px-2 py-1 backdrop-blur-sm sm:right-6 sm:bottom-5"
+          className="pointer-events-auto absolute right-4 bottom-4 z-20 flex items-center gap-1 rounded-full bg-navy/60 px-2 py-1 backdrop-blur-sm sm:right-6 sm:bottom-5"
         >
           {slides.map((slide, i) => (
             <button
